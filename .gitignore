@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pkg
+out/
+output/
+.ps4extract_gui.json
